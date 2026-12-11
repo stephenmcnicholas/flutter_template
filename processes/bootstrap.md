@@ -13,6 +13,7 @@ Follow this document step by step when creating a new app from `flutter_template
 ```bash
 # Replace <appname> with the project slug (e.g. mealplanner, lifeuk)
 rsync -av --exclude='.git' --exclude='build/' --exclude='.dart_tool/' \
+  --exclude='ios/Runner/GoogleService-Info.plist' --exclude='android/app/google-services.json' \
   /Users/stephenmcnicholas/Developer/flutter_template/ \
   /Users/stephenmcnicholas/Developer/<appname>/
 cd /Users/stephenmcnicholas/Developer/<appname>
@@ -135,7 +136,9 @@ Claude places the files he downloads:
 1. Download `google-services.json`
 2. Place at `android/app/google-services.json`
 
-These files contain API keys. They are already in `.gitignore`. Do not commit them.
+These files contain API keys. They are in `.gitignore`. Do not commit them. The template's own copies (Fytter's) are excluded from step 1's copy; if either file exists before this step, it is not this app's, so delete it.
+
+Also set the Firebase project ID in `.firebaserc` (the template holds the placeholder `<firebase-project-id>`).
 
 ---
 
