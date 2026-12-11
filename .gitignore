@@ -55,3 +55,8 @@ coverage/
 
 # Superpowers plugin local cache
 .superpowers/
+
+# Firebase config files hold one app's API keys: never commit, never copy into a new app.
+# Each app downloads its own in bootstrap step 6.
+ios/Runner/GoogleService-Info.plist
+android/app/google-services.json
