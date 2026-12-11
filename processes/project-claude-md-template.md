@@ -1,13 +1,14 @@
 # CLAUDE.md: [App Name]
 
 > Generated from flutter_template at project kickoff. This file says what this app is.
-> How we work: `processes/CLAUDE.md`. Technical conventions: `CLAUDE.md` in `flutter_template`.
+> How we work: `~/Developer/flutter_template/processes/CLAUDE.md`, the master copy for every app (this repo keeps no copy of `processes/`). Technical conventions: `~/Developer/flutter_template/CLAUDE.md`.
 
 ## Start of every session
 
-1. Read `docs/STATUS.md`: the current state, blockers and next step.
-2. Read `docs/decisions.md`, and the current round on the launch plan page.
-3. Read `docs/glossary.md` and use its words.
+1. Read `~/Developer/flutter_template/processes/CLAUDE.md`, the master copy of how we work. It may have changed since the last session.
+2. Read `docs/STATUS.md`: the current state, blockers and next step.
+3. Read `docs/decisions.md`, and the current round on the launch plan page.
+4. Read `docs/glossary.md` and use its words.
 
 ## What this app is
 

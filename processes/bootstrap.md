@@ -1,6 +1,6 @@
 # Bootstrap: a new app from the template
 
-Follow this document step by step when creating a new app from `flutter_template`. It fits into the whole process in `processes/CLAUDE.md`: steps 1 to 3 are stage 2 (new repo), step 4 is stage 3 (product definition) and steps 5 to 11 are stage 4 (finish set-up).
+Follow this document step by step when creating a new app from `flutter_template`. `processes/` and `PRODUCT_OWNER_PLAYBOOK.md` stay in the template: every app follows the master copy here and keeps none of its own, so a change to the process reaches every app at its next session. It fits into the whole process in `processes/CLAUDE.md`: steps 1 to 3 are stage 2 (new repo), step 4 is stage 3 (product definition) and steps 5 to 11 are stage 4 (finish set-up).
 
 **Before you start:** the idea has a brief in `~/Developer/appIdeas/ideas/<idea>/brief.md` that says "Decision: build".
 
@@ -14,6 +14,7 @@ Follow this document step by step when creating a new app from `flutter_template
 # Replace <appname> with the project slug (e.g. mealplanner, lifeuk)
 rsync -av --exclude='.git' --exclude='build/' --exclude='.dart_tool/' \
   --exclude='ios/Runner/GoogleService-Info.plist' --exclude='android/app/google-services.json' \
+  --exclude='processes/' --exclude='PRODUCT_OWNER_PLAYBOOK.md' \
   /Users/stephenmcnicholas/Developer/flutter_template/ \
   /Users/stephenmcnicholas/Developer/<appname>/
 cd /Users/stephenmcnicholas/Developer/<appname>
@@ -81,7 +82,7 @@ Edit `lib/src/data/app_database_connection_io.dart`, changing `fytter.sqlite` to
 ## Step 3: Add the docs and the brief
 
 ```bash
-cp -R processes/docs-skeleton docs
+cp -R /Users/stephenmcnicholas/Developer/flutter_template/processes/docs-skeleton docs
 cp /Users/stephenmcnicholas/Developer/appIdeas/ideas/<idea>/brief.md docs/brief.md
 ```
 
@@ -101,7 +102,7 @@ Ask Stephen one question at a time, each with a recommendation, until no product
 Record each answer in `docs/decisions.md` as it is given. Then:
 
 ```bash
-cp processes/project-claude-md-template.md CLAUDE.md
+cp /Users/stephenmcnicholas/Developer/flutter_template/processes/project-claude-md-template.md CLAUDE.md
 ```
 
 Fill in every section. This replaces the template's own `CLAUDE.md` in this project; the template's technical conventions stay in `flutter_template/CLAUDE.md`.
