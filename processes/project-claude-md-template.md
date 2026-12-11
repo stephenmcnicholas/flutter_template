@@ -1,26 +1,29 @@
-# CLAUDE.md — [App Name]
+# CLAUDE.md: [App Name]
 
-> Generated from flutter_template at project kickoff.
-> This file is the single source of truth for what this app is.
+> Generated from flutter_template at project kickoff. This file says what this app is.
+> How we work: `processes/CLAUDE.md`. Technical conventions: `CLAUDE.md` in `flutter_template`.
+
+## Start of every session
+
+1. Read `docs/STATUS.md`: the current state, blockers and next step.
+2. Read `docs/decisions.md`, and the current round on the launch plan page.
+3. Read `docs/glossary.md` and use its words.
 
 ## What this app is
 
-[One paragraph: the problem it solves, who it's for, and the core value proposition.]
+[One paragraph: the problem it solves, who it's for, and why they'd pay. Taken from `docs/brief.md`.]
 
 ## Target market
 
-[Country/region, demographic, platform.]
+[Country or region, who the users are, platform, price.]
 
-## MVP scope
+## Milestones
 
-**In scope:**
-- [Feature 1]
-- [Feature 2]
-- [Feature 3]
+| Milestone | Goal | Done when |
+|---|---|---|
+| [M1] | [what users can do at the end] | [one test anyone could check] |
 
-**Out of scope (explicitly):**
-- [Thing that's not in MVP]
-- [Another thing not in MVP]
+Each milestone's scope, rounds and tickets are on the GitHub board and the launch plan page.
 
 ## Active modules
 
@@ -29,29 +32,35 @@
 | auth | Yes / No | |
 | database | Yes / No | |
 | notifications | Yes / No | |
-| ai | Yes / No | [vendor/model if known] |
+| ai | Yes / No | [vendor and model, if known] |
 | payments | Yes / No | |
 | onboarding | Yes / No | |
+| sync | Yes / No | |
 
-## Domain vocabulary
+## Firebase and stores
 
-[Define the precise names for the key concepts in this app. Claude will use these names consistently.]
-
-- **[Term]:** [Definition]
-- **[Term]:** [Definition]
-
-## Firebase project
-
-- Project ID: [project-id]
-- iOS bundle ID: [com.example.appname]
-- Android package: [com.example.appname]
+- Firebase project ID: [project-id]
+- iOS bundle ID: [com.stephenmcnicholas.appname]
+- Android package: [com.stephenmcnicholas.appname]
+- App Store Connect app record: [name, created yes or no]
 
 ## Key product decisions
 
-[Any product decisions that affect implementation and that Claude should not question.]
+The decisions themselves and their reasons are in `docs/decisions.md`. List here only the few that every session must know, each with its decisions entry title.
 
-## References
+## Key files
 
-- Spec: `docs/superpowers/specs/YYYY-MM-DD-[topic]-design.md`
-- Plan: `docs/superpowers/plans/YYYY-MM-DD-[topic].md`
-- Template: `flutter_template` — see its `CLAUDE.md` for all technical conventions
+| File | Purpose |
+|---|---|
+| `docs/brief.md` | The research brief the decision to build was based on |
+| `docs/STATUS.md` | Where things stand right now. Overwrite it each session. |
+| `docs/decisions.md` | Every decision and its reasons. Append only. |
+| `docs/glossary.md` | One name for each thing |
+| `docs/specs/` | One spec per feature, approved before any code. Start from `TEMPLATE.md`. |
+| `.claude/launch-plan.json` | Launch plan settings (hidden from git) |
+
+## GitHub
+
+- Repo: stephenmcnicholas/[appname]
+- Project board: [number]
+- Launch plan page: [artifact URL]

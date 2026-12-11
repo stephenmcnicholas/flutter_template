@@ -4,13 +4,9 @@ This file provides context for Claude Code when working in any project built fro
 
 ## Starting a new app
 
-If the user has just opened this directory and wants to build a new app, your first and only action is:
+If the user has just opened this directory and wants to build a new app, first read `processes/CLAUDE.md`. It sets out the whole process, from the idea to the first round. Then check the idea has a brief in `~/Developer/appIdeas/ideas/<idea>/brief.md` that says "Decision: build". If it has none, say so and offer to do the demand check first.
 
-**Invoke `superpowers:brainstorming` before doing anything else.**
-
-Do not write code, scaffold a project, or ask clarifying questions before brainstorming. The brainstorm produces the spec, the project CLAUDE.md, the module inclusion decisions, and the implementation plan — in that order. Nothing gets built until that output exists and the user has approved it.
-
-See `processes/CLAUDE.md` for the full workflow. See `processes/bootstrap.md` for the bootstrapping steps that follow.
+With the brief in place, follow `processes/bootstrap.md`. Don't write any feature code until the product definition is done, the milestones and rounds are planned, and the round's specs are approved.
 
 ---
 
