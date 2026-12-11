@@ -4,9 +4,9 @@ This file provides context for Claude Code when working in any project built fro
 
 ## Starting a new app
 
-If the user has just opened this directory and wants to build a new app, first read `processes/CLAUDE.md`. It sets out the whole process, from the idea to the first round. Then check the idea has a brief in `~/Developer/appIdeas/ideas/<idea>/brief.md` that says "Decision: build". If it has none, say so and offer to do the demand check first.
+If the user has just opened this directory and wants to build a new app, first read `~/Developer/flutter_template/processes/CLAUDE.md`. It sets out the whole process, from the idea to the first round. Then check the idea has a brief in `~/Developer/appIdeas/ideas/<idea>/brief.md` that says "Decision: build". If it has none, say so and offer to do the demand check first.
 
-With the brief in place, follow `processes/bootstrap.md`. Don't write any feature code until the product definition is done, the milestones and rounds are planned, and the round's specs are approved.
+With the brief in place, follow `~/Developer/flutter_template/processes/bootstrap.md`. Don't write any feature code until the product definition is done, the milestones and rounds are planned, and the round's specs are approved.
 
 ---
 

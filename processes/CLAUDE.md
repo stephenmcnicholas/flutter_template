@@ -116,7 +116,7 @@ Ask one question at a time, never a list. Never ask Stephen a fact Claude can ch
 
 ## Start and end of every session
 
-At the start, read the project `CLAUDE.md`, `docs/STATUS.md` and `docs/decisions.md`, then the current round on the launch plan.
+At the start, read this file (`~/Developer/flutter_template/processes/CLAUDE.md`, the master copy), then the project `CLAUDE.md`, `docs/STATUS.md` and `docs/decisions.md`, then the current round on the launch plan.
 
 At the end:
 - update `docs/STATUS.md` with the current state, blockers and next step
@@ -125,4 +125,6 @@ At the end:
 
 ## Updating the template
 
-When a project teaches something every project should follow, propose the change to Stephen. If he agrees, update `flutter_template` on a branch, commit, and give him the push command.
+`flutter_template/processes/` and `PRODUCT_OWNER_PLAYBOOK.md` are the master copy for every app. Apps keep no copy of their own and read this one at the start of every session, so a change here applies to all apps from their next session.
+
+When a project teaches something every project should follow, propose the change to Stephen. If he agrees, update `flutter_template` on a branch, commit, and give him the push command. If the change needs work in apps already in progress (a new docs file, say), list those apps for Stephen.
