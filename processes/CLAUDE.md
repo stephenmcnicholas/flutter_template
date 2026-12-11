@@ -125,6 +125,8 @@ At the end:
 
 ## Updating the template
 
-`flutter_template/processes/` and `PRODUCT_OWNER_PLAYBOOK.md` are the master copy for every app. Apps keep no copy of their own and read this one at the start of every session, so a change here applies to all apps from their next session.
+This process and the template apply to Stephen's personal app projects only. Never apply them to work projects, and never copy files, decisions or process between personal and work projects in either direction.
+
+`flutter_template/processes/` and `PRODUCT_OWNER_PLAYBOOK.md` are the master copy for every personal app. Apps keep no copy of their own and read this one at the start of every session, so a change here applies to all apps from their next session.
 
 When a project teaches something every project should follow, propose the change to Stephen. If he agrees, update `flutter_template` on a branch, commit, and give him the push command. If the change needs work in apps already in progress (a new docs file, say), list those apps for Stephen.
